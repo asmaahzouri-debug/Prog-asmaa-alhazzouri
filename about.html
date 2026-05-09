@@ -1,0 +1,165 @@
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>من نحن | سياحتك للدنيا</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50; 
+            --accent-color: #3498db;   
+            --text-color: #333;
+            --bg-gradient: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image: var(--bg-gradient);
+            background-attachment: fixed;
+            color: var(--text-color);
+        }
+
+        /* القائمة العلوية */
+        nav {
+            background-color: var(--primary-color);
+            padding: 15px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        /* الحاوية الرئيسية */
+        .container {
+            max-width: 850px;
+            margin: 50px auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+
+        /* قسم الصورة المميز */
+        .header-image {
+            width: 100%;
+            height: 400px;
+            /* رابط صورة مباشر يعمل فوراً */
+            background-image: url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            border-bottom: 8px solid var(--accent-color);
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: var(--accent-color);
+            border-right: 4px solid var(--primary-color);
+            padding-right: 15px;
+            margin-top: 30px;
+        }
+
+        p {
+            line-height: 1.8;
+            font-size: 1.1em;
+            text-align: justify;
+        }
+
+        /* تنسيق القائمة بشكل جميل */
+        .features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 20px;
+            padding: 0;
+            list-style: none;
+        }
+
+        .features li {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 10px;
+            font-weight: bold;
+            color: var(--primary-color);
+            text-align: center;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #7f8c8d;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="destinations.html">الوجهات</a>
+    <a href="about.html" style="border-bottom: 2px solid white;">من نحن</a>
+    <a href="contact.html">تواصل معنا</a>
+</nav>
+
+<div class="container">
+    <div class="header-image"></div>
+
+    <div class="content">
+        <h1>من نحن؟</h1>
+        <p class="subtitle">شريكك الموثوق في كل رحلة استكشاف</p>
+
+        <section>
+            <h2>رؤيتنا</h2>
+            <p>
+                نحن في "سياحتك للدنيا" نؤمن أن السفر ليس مجرد تذكرة طيران وفندق، بل هو تجربة روحية وثقافية تغير نظرتك للعالم. نسعى لأن نكون الجسر الذي يربطك بأجمل معالم كوكبنا بكل سهولة وراحة.
+            </p>
+        </section>
+ <section>
+            <h2>لماذا تختارنا؟</h2>
+            <p>
+                لأننا نهتم بالتفاصيل الصغيرة قبل الكبيرة. فريقنا مكون من خبراء سفر زاروا أكثر من 50 دولة ليقدموا لك النصيحة الصادقة والبرنامج السياحي الذي يناسب ميزانيتك وتطلعاتك.
+            </p>
+            
+            <ul class="features">
+                <li>✨ حجوزات طيران فورية</li>
+                <li>🏨 فنادق مختارة بعناية</li>
+                <li>🗺️ مرشدون سياحيون محترفون</li>
+                <li>📞 دعم فني 24/7</li>
+            </ul>
+        </section>
+    </div>
+</div>
+
+<footer>
+    جميع الحقوق محفوظة &copy; 2026 | تصميم أسماء الحزوري
+</footer>
+
+</body>
+</html>

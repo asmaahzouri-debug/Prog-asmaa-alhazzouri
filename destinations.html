@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>وجهاتنا العربية | سياحتك للدنيا</title>
+    <style>
+        :root { 
+            --primary-dark: #0f172a; /* أزرق ليلي فخم */
+            --accent: #38bdf8; /* أزرق سماوي للتحديد */
+            --orange-tag: #f97316; /* برتقالي للأسعار */
+            --card-bg: #1e293b; /* أزرق غامق للبطاقات */
+            --text-light: #f1f5f9;
+        }
+
+        body { 
+            font-family: 'Segoe UI', sans-serif; 
+            margin: 0; 
+            background-color: var(--primary-dark); 
+            color: var(--text-light); 
+        }
+        
+        nav { 
+            background: rgba(15, 23, 42, 0.95); 
+            padding: 20px; 
+            text-align: center; 
+            border-bottom: 2px solid var(--accent);
+        }
+        nav a { color: white; text-decoration: none; margin: 0 20px; font-weight: bold; }
+
+        .container { max-width: 1200px; margin: 40px auto; padding: 20px; }
+
+        h1 { 
+            color: var(--accent); 
+            text-align: center; 
+            font-size: 2.5em; 
+            margin-bottom: 40px; 
+        }
+
+        /* الجدول المطور */
+        table { 
+            width: 100%; 
+            border-collapse: collapse; 
+            background: var(--card-bg); 
+            border-radius: 15px; 
+            overflow: hidden; 
+            margin-bottom: 60px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5); 
+        }
+        th, td { padding: 18px; border: 1px solid #334155; text-align: center; }
+        th { background: var(--accent); color: var(--primary-dark); font-size: 1.2em; }
+        td { color: #cbd5e1; }
+
+        /* شبكة الصور والمعالم */
+        .grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+            gap: 30px; 
+        }
+        
+        .card { 
+            background: var(--card-bg); 
+            border-radius: 20px; 
+            overflow: hidden; 
+            transition: 0.4s;
+            border: 1px solid #334155;
+        }
+        .card:hover { transform: translateY(-10px); border-color: var(--accent); }
+
+        .card img { 
+            width: 100%; 
+            height: 220px; 
+            object-fit: cover; 
+        }
+        
+        .card-body { padding: 20px; text-align: center; }
+        .card h3 { color: var(--accent); margin-bottom: 15px; }
+        .price { 
+            background: var(--orange-tag); 
+            color: white; 
+            padding: 5px 20px; 
+            border-radius: 50px; 
+            font-weight: bold; 
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#">الرئيسية</a>
+    <a href="#">الوجهات السياحية</a>
+    <a href="#">تواصل معنا</a>
+</nav>
+
+<div class="container">
+    <h1>دليلك لأجمل المعالم العربية</h1>
+    
+    <table>
+        <tr>
+            <th>الوجهة</th>
+            <th>أشهر المعالم</th>
+            <th>المدة</th>
+            <th>السعر</th>
+        </tr>
+        <tr><td>الأردن</td><td>البتراء ووادي رم</td><td>5 أيام</td><td>550$</td></tr>
+        <tr><td>السعودية</td><td>العلا وبرج المملكة</td><td>6 أيام</td><td>850$</td></tr>
+        <tr><td>مصر</td><td>الأهرامات وخان الخليلي</td><td>7 أيام</td><td>600$</td></tr>
+        <tr><td>لبنان</td><td>بيروت وجعيتا</td><td>4 أيام</td><td>400$</td></tr>
+        <tr><td>الإمارات</td><td>برج خليفة ودبي مول</td><td>5 أيام</td><td>900$</td></tr>
+        <tr><td>المغرب</td><td>ساحة الفنا وشفشاون</td><td>6 أيام</td><td>750$</td></tr>
+    </table>
+
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.pexels.com/photos/4388167/pexels-photo-4388167.jpeg?auto=compress&cs=tinysrgb&w=400" alt="البتراء">
+            <div class="card-body">
+                <h3>الأردن</h3>
+                <span class="price">550$</span>
+            </div>
+        </div>
+ <div class="card">
+            <img src="https://images.pexels.com/photos/14101183/pexels-photo-14101183.jpeg?auto=compress&cs=tinysrgb&w=400" alt="العلا">
+            <div class="card-body">
+                <h3>السعودية</h3>
+                <span class="price">850$</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg?auto=compress&cs=tinysrgb&w=400" alt="الأهرامات">
+            <div class="card-body">
+                <h3>مصر</h3>
+                <span class="price">600$</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.pexels.com/photos/10106001/pexels-photo-10106001.jpeg?auto=compress&cs=tinysrgb&w=400" alt="بيروت">
+            <div class="card-body">
+                <h3>لبنان</h3>
+                <span class="price">400$</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.pexels.com/photos/3767673/pexels-photo-3767673.jpeg?auto=compress&cs=tinysrgb&w=400" alt="دبي">
+            <div class="card-body">
+                <h3>الإمارات</h3>
+                <span class="price">900$</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.pexels.com/photos/3509315/pexels-photo-3509315.jpeg?auto=compress&cs=tinysrgb&w=400" alt="المغرب">
+            <div class="card-body">
+                <h3>المغرب</h3>
+                <span class="price">750$</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer style="text-align: center; padding: 40px; color: #64748b;">
+    <p>© 2026 تصميم أسماء الحزوري | جميع الحقوق محفوظة</p>
+</footer>
+
+</body>
+</html>

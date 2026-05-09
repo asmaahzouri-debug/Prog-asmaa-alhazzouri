@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>تواصل معنا</title>
+    <style>
+        body { font-family: Arial; background-color: #fdfdfd; }
+        nav { background: #34495e; padding: 15px; text-align: center; }
+        nav a { color: white; text-decoration: none; margin: 10px; }
+        .form-container { width: 400px; margin: 50px auto; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        input, select, textarea { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; }
+        input[type="submit"] { background: #3498db; color: white; border: none; cursor: pointer; }
+        input[type="submit"]:hover { background: #2980b9; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="destinations.html">الوجهات السياحية</a>
+    <a href="about.html">من نحن</a>
+    <a href="contact.html">تواصل معنا</a>
+</nav>
+
+<div class="form-container">
+    <h2 style="text-align: center;">راسلنا للحجز</h2>
+    <form action="#">
+        <label for="name">الاسم الكامل:</label>
+        <input type="text" id="name" name="name" placeholder="أدخل اسمك هنا" required>
+
+        <label for="email">البريد الإلكتروني:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="country">الوجهة المطلوبة:</label>
+        <select id="country" name="country">
+            <option value="maldives">جزر المالديف</option>
+            <option value="paris">باريس</option>
+            <option value="turkey">تركيا</option>
+        </select>
+
+        <label for="msg">ملاحظات إضافية:</label>
+        <textarea id="msg" name="msg" rows="4"></textarea>
+
+        <input type="submit" value="إرسال الطلب">
+    </form>
+</div>
+
+</body>
+</html>
